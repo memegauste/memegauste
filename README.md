@@ -1,6 +1,6 @@
 # Hi, I’m Patrick Szczepański
 
-I build web apps and integrations with Python and Django. I also write Discord bots and browser tools, and explore operating system development in C.
+I build web apps and integrations with Python and Django. I also write Discord bots and browser tools.
 
 I’m also a speedcuber and compete in WCA events from time to time. [WCA profile](https://www.worldcubeassociation.org/persons/2014SZCZ02)
 
